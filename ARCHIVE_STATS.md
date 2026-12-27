@@ -1,13 +1,13 @@
 # Jamulus Server List Archive Statistics
 
-The archive contains 1243 daily snapshots since 2023-08-01.
+The archive contains 1244 daily snapshots since 2023-08-01.
 
 ## Latest Daily Snapshot
 
-- **Date**: 2026-12-25
-- **URL**: [daily/2026-12/2026-12-25.ndjson.br](https://jamulus-archive.ap-south-1.linodeobjects.com/main/daily/2026-12/2026-12-25.ndjson.br)
-- **Compressed Size**: 186.47 KB (190,944 bytes)
-- **Uncompressed Size**: 23.18 MB (24,306,757 bytes)
+- **Date**: 2026-12-26
+- **URL**: [daily/2026-12/2026-12-26.ndjson.br](https://jamulus-archive.ap-south-1.linodeobjects.com/main/daily/2026-12/2026-12-26.ndjson.br)
+- **Compressed Size**: 185.25 KB (189,695 bytes)
+- **Uncompressed Size**: 23.20 MB (24,330,505 bytes)
 
 ---
 
